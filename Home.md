@@ -123,5 +123,3 @@ This foundation will be extended in upcoming sections to:
 2. Implement different types of mock services
 3. Demonstrate integration patterns between client and server
 4. Explore testing strategies using mock services
-
-Similar code found with 1 license type
