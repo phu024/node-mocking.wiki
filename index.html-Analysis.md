@@ -69,5 +69,3 @@ The `<template>` element (ID `item`) defines the structure for each product:
 
 ## Web Component Integration
 The template is designed to be used with the custom `<product-item>` element defined in app.js. This separation of structure (HTML) from behavior (JavaScript) follows modern web development best practices and enables component reusability.
-
-Similar code found with 2 license types
